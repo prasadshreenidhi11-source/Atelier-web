@@ -1,17 +1,41 @@
-# React + Vite
+# Atelier: Premium Real Estate
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A home is more than a place.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_site-2ea44f?style=for-the-badge)](https://atelier-web-rust.vercel.app) ![Stack](https://img.shields.io/badge/Built_with-React-61DAFB?style=for-the-badge)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+<img width="1832" height="977" alt="Atelier: Premium Real Estate hero section" src="https://github.com/user-attachments/assets/893f8739-c594-4bdf-81f8-c7d23cf01837" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About
 
-## Expanding the ESLint configuration
+An editorial-style property website with large imagery and refined typography.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-<img width="1832" height="977" alt="image" src="https://github.com/user-attachments/assets/893f8739-c594-4bdf-81f8-c7d23cf01837" />
+## Features
+
+- Hero and featured properties
+- Signature property and interiors showcase
+- Locations and journal stories
+- Why Atelier and final call to action
+
+## Tech stack
+
+React · Vite · CSS
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```bash
+git clone https://github.com/prasadshreenidhi11-source/Atelier-web.git
+cd Atelier-web
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+## Author
+
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
